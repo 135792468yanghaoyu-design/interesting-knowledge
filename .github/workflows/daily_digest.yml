@@ -1,0 +1,107 @@
+name: 每日权威趣味文献雷达 (Daily Paper Radar)
+
+on:
+  schedule:
+    # 每天 UTC 00:00 运行 = 北京时间每天早上 08:00 自动推送！
+    - cron: '0 0 * * *'
+
+  workflow_dispatch:
+    inputs:
+      max_papers:
+        description: '覆盖今日精选篇数（留空使用 config.toml 默认值 8）'
+        required: false
+        default: ''
+      dry_run:
+        description: '试运行模式（仅生成页面，不更新历史去重也不发送推送）'
+        type: boolean
+        required: false
+        default: false
+      skip_notify:
+        description: '仅更新网页与存档，不发送消息推送'
+        type: boolean
+        required: false
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-paper-radar
+  cancel-in-progress: false
+
+jobs:
+  fetch-curate-and-push:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: 检出仓库代码
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: 配置 Python 3.12 环境
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: 运行每日权威文献抓取、免费 AI 概括与推送
+        env:
+          ZHIPU_API_KEY: ${{ secrets.ZHIPU_API_KEY }}
+          ZHIPU_MODEL: ${{ secrets.ZHIPU_MODEL }}
+          SILICONFLOW_API_KEY: ${{ secrets.SILICONFLOW_API_KEY }}
+          SILICONFLOW_MODEL: ${{ secrets.SILICONFLOW_MODEL }}
+          CUSTOM_AI_BASE_URL: ${{ secrets.CUSTOM_AI_BASE_URL }}
+          CUSTOM_AI_API_KEY: ${{ secrets.CUSTOM_AI_API_KEY }}
+          CUSTOM_AI_MODEL: ${{ secrets.CUSTOM_AI_MODEL }}
+          SERVERCHAN_SENDKEY: ${{ secrets.SERVERCHAN_SENDKEY }}
+          PUSHPLUS_TOKEN: ${{ secrets.PUSHPLUS_TOKEN }}
+          PUSHPLUS_TOPIC: ${{ secrets.PUSHPLUS_TOPIC }}
+          FEISHU_WEBHOOK_URL: ${{ secrets.FEISHU_WEBHOOK_URL }}
+          FEISHU_SECRET: ${{ secrets.FEISHU_SECRET }}
+          DINGTALK_WEBHOOK_URL: ${{ secrets.DINGTALK_WEBHOOK_URL }}
+          DINGTALK_SECRET: ${{ secrets.DINGTALK_SECRET }}
+          WECOM_WEBHOOK_URL: ${{ secrets.WECOM_WEBHOOK_URL }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          BARK_URL: ${{ secrets.BARK_URL }}
+          SITE_URL: ${{ secrets.SITE_URL }}
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+          CONTACT_EMAIL: ${{ secrets.CONTACT_EMAIL }}
+          INPUT_MAX_PAPERS: ${{ inputs.max_papers }}
+          INPUT_DRY_RUN: ${{ inputs.dry_run }}
+          INPUT_SKIP_NOTIFY: ${{ inputs.skip_notify }}
+        run: |
+          ARGS=()
+          if [ -n "$INPUT_MAX_PAPERS" ]; then
+            ARGS+=(--max-papers "$INPUT_MAX_PAPERS")
+          fi
+          if [ "$INPUT_DRY_RUN" = "true" ]; then
+            ARGS+=(--dry-run)
+          fi
+          if [ "$INPUT_SKIP_NOTIFY" = "true" ]; then
+            ARGS+=(--no-notify)
+          fi
+          python -m src.main "${ARGS[@]}"
+
+      - name: 自动提交每日归档、去重历史与静态网页更新
+        if: ${{ inputs.dry_run != true }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for dir in data archive docs; do
+            [ -d "$dir" ] && git add "$dir"
+          done
+          if git diff --cached --quiet; then
+            echo "今日无新增变更，跳过提交。"
+          else
+            TODAY=$(TZ='Asia/Shanghai' date +'%Y-%m-%d')
+            git commit -m "chore(digest): 更新每日权威趣味文献日报 ${TODAY} [skip ci]"
+            git pull --rebase --autostash origin "${GITHUB_REF_NAME}" || true
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
