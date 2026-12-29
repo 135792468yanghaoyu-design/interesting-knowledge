@@ -1,0 +1,2 @@
+# 本项目完全基于 Python 3.11+ 标准库编写（无需安装第三方依赖）
+# 兼容本地 Windows/macOS/Linux 与 GitHub Actions 云端环境，零依赖冲突、极速启动！
