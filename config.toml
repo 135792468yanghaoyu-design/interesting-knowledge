@@ -115,6 +115,54 @@ issn = "2041-1723"
 rss_url = ""
 authority_weight = 8
 
+[[sources.top_journals.journals]]
+name = "Current Biology"
+issn = "1879-0445"
+rss_url = "https://www.cell.com/current-biology/current.rss"
+authority_weight = 9
+
+[[sources.top_journals.journals]]
+name = "Psychological Science"
+issn = "1467-9280"
+rss_url = ""
+authority_weight = 9
+
+[[sources.top_journals.journals]]
+name = "Nature Aging"
+issn = "2662-8465"
+rss_url = "https://www.nature.com/nataging.rss"
+authority_weight = 9
+
+[[sources.top_journals.journals]]
+name = "Nature Mental Health"
+issn = "2731-6076"
+rss_url = "https://www.nature.com/natmentalhealth.rss"
+authority_weight = 9
+
+[[sources.top_journals.journals]]
+name = "Nature Food"
+issn = "2662-1355"
+rss_url = "https://www.nature.com/natfood.rss"
+authority_weight = 9
+
+[[sources.top_journals.journals]]
+name = "PNAS Nexus"
+issn = "2752-6542"
+rss_url = ""
+authority_weight = 8
+
+[[sources.top_journals.journals]]
+name = "PLOS Biology"
+issn = "1545-7885"
+rss_url = ""
+authority_weight = 8
+
+[[sources.top_journals.journals]]
+name = "eLife"
+issn = "2050-084X"
+rss_url = ""
+authority_weight = 8
+
 # ------------------------------------------------------------------------------
 # 赛道 2：人工智能与计算机（Hugging Face Daily Papers + arXiv）
 # ------------------------------------------------------------------------------
@@ -131,48 +179,60 @@ arxiv_max_results = 20
 lookback_days = 7
 
 # ------------------------------------------------------------------------------
-# 赛道 3：生命科学与医学（PubMed 顶刊直抓，自带权威摘要与 PMC 免费全文）
+# 赛道 3：生命科学与医学（PubMed 顶刊 + bioRxiv / medRxiv 权威预印本，带免费全文）
 # ------------------------------------------------------------------------------
 [sources.life_med]
 enabled = true
 label = "生命与医学"
 lookback_days = 14
-max_results = 22
-# PubMed 检索期刊范围（可按需增减）
+max_results = 26
+# PubMed 检索期刊范围（覆盖顶级综合医学、睡眠、心理、营养与公共健康期刊）
 journals = [
   "Nature",
   "Science",
   "Cell",
   "Lancet",
+  "Lancet Public Health",
   "N Engl J Med",
   "JAMA",
+  "JAMA Intern Med",
   "BMJ",
   "Nat Med",
   "Nat Neurosci",
-  "Nat Biotechnol"
+  "Nat Aging",
+  "Curr Biol",
+  "Psychol Sci",
+  "Sleep"
 ]
+# 新增权威预印本网站：bioRxiv（动物行为/神经科学）与 medRxiv（营养/心理/公共健康）
+biorxiv_enabled = true
+medrxiv_enabled = true
+rxiv_lookback_days = 7
+rxiv_max_per_server = 10
+biorxiv_categories = ["animal_behavior_and_cognition", "neuroscience", "evolutionary_biology"]
+medrxiv_categories = ["nutrition", "psychiatry_and_clinical_psychology", "public_and_global_health", "epidemiology"]
 
 # ------------------------------------------------------------------------------
-# 赛道 4：自定义学科与趣味关键词（物理/心理/材料/天文/经济/演化等，自由增减！）
+# 赛道 4：生活趣味与跨学科探索（与日常生活强相关、反直觉、有实用启发或谈资价值！）
 # ------------------------------------------------------------------------------
 [sources.custom_topics]
 enabled = true
-label = "跨学科探索"
+label = "生活与跨学科"
 lookback_days = 21
 max_per_topic = 8
 
 [[sources.custom_topics.topics]]
-name = "心理与认知行为"
-keywords = ["psychology", "sleep", "decision making", "cognitive bias", "behavioral economics"]
+name = "睡眠大脑与情绪心理"
+keywords = ["sleep", "circadian rhythm", "memory", "happiness", "stress", "procrastination", "music psychology"]
 
 [[sources.custom_topics.topics]]
-name = "物理天文与地球奥秘"
-keywords = ["exoplanet", "quantum entanglement", "dark matter", "deep sea", "climate tipping"]
+name = "饮食运动与长寿健康"
+keywords = ["coffee", "intermittent fasting", "exercise", "gut microbiome", "longevity", "screen time", "walking"]
 
 [[sources.custom_topics.topics]]
-name = "材料能源与黑科技"
-keywords = ["solid-state battery", "superconductor", "metamaterial", "brain-computer interface"]
+name = "社交消费与人类怪癖"
+keywords = ["decision making", "cognitive bias", "behavioral economics", "social connection", "humor", "habit"]
 
 [[sources.custom_topics.topics]]
-name = "历史演化与社会科学"
-keywords = ["archaeology", "human evolution", "ancient DNA", "longevity", "social network"]
+name = "宠物动物与科技生活"
+keywords = ["dog cognition", "cat behavior", "animal intelligence", "urban nature", "wearable health", "AI daily life"]

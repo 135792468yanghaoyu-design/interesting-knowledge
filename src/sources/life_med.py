@@ -15,6 +15,7 @@ logger = logging.getLogger(__name__)
 
 PUBMED_ESEARCH_URL = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
 PUBMED_EFETCH_URL = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi"
+BIORXIV_API_BASE = "https://api.biorxiv.org/details"
 
 MONTH_MAP = {
     "jan": "01", "feb": "02", "mar": "03", "apr": "04",
@@ -157,5 +158,89 @@ def fetch_life_med_papers(cfg: dict[str, Any]) -> list[Paper]:
                 authority_weight=10 if top_tier else 9,
             )
         )
+
+    # 额外抓取 bioRxiv / medRxiv 权威预印本（自带完整摘要与免费 PDF）
+    rxiv_days = int(cfg.get("rxiv_lookback_days", 7))
+    rxiv_max = int(cfg.get("rxiv_max_per_server", 10))
+    if cfg.get("biorxiv_enabled", False):
+        cats = list(cfg.get("biorxiv_categories", ["animal_behavior_and_cognition", "neuroscience"]))
+        try:
+            papers.extend(_fetch_rxiv_papers("biorxiv", cats, rxiv_days, rxiv_max, track_label))
+        except Exception as exc:
+            logger.debug("bioRxiv 抓取失败: %s", exc)
+
+    if cfg.get("medrxiv_enabled", False):
+        cats = list(cfg.get("medrxiv_categories", ["nutrition", "psychiatry_and_clinical_psychology", "public_and_global_health"]))
+        try:
+            papers.extend(_fetch_rxiv_papers("medrxiv", cats, rxiv_days, rxiv_max, track_label))
+        except Exception as exc:
+            logger.debug("medRxiv 抓取失败: %s", exc)
+
+    return papers
+
+
+def _fetch_rxiv_papers(
+    server: str,
+    categories: list[str],
+    lookback_days: int,
+    max_items: int,
+    track_label: str,
+) -> list[Paper]:
+    """从 bioRxiv / medRxiv 官方免费 JSON 接口抓取贴近生活与健康的最新预印本。"""
+    url = f"{BIORXIV_API_BASE}/{server}/{lookback_days}d/0/json"
+    data = http_get_json(url, timeout=25.0, retries=1)
+    collection = data.get("collection") or []
+    allowed = {c.strip().lower().replace("_", " ") for c in categories if c.strip()}
+
+    papers: list[Paper] = []
+    seen_dois: set[str] = set()
+    for rec in reversed(collection):
+        cat_raw = str(rec.get("category") or "").strip()
+        cat_norm = cat_raw.lower().replace("_", " ")
+        if allowed and cat_norm not in allowed:
+            continue
+
+        title = strip_markup(rec.get("title") or "")
+        if is_noise_title(title):
+            continue
+        abstract = strip_markup(rec.get("abstract") or "")
+        if len(abstract) < 80:
+            continue
+
+        doi = normalize_doi(rec.get("doi"))
+        if not doi or doi in seen_dois:
+            continue
+        seen_dois.add(doi)
+
+        version = str(rec.get("version") or "1").strip()
+        domain = "www.medrxiv.org" if server == "medrxiv" else "www.biorxiv.org"
+        article_url = f"https://{domain}/content/{doi}v{version}"
+        pdf_url = f"{article_url}.full.pdf"
+
+        raw_authors = str(rec.get("authors") or "")
+        authors = [a.strip() for a in raw_authors.split(";") if a.strip()][:6]
+        pub_date = str(rec.get("date") or datetime.now(timezone.utc).strftime("%Y-%m-%d"))[:10]
+        label_name = "medRxiv" if server == "medrxiv" else "bioRxiv"
+
+        papers.append(
+            Paper(
+                uid=compute_paper_uid(doi=doi, title=title),
+                title=title,
+                track="life_med",
+                track_label=track_label,
+                venue=f"{label_name} ({cat_raw})" if cat_raw else label_name,
+                published_date=pub_date,
+                authors=authors,
+                abstract=abstract,
+                url=article_url,
+                pdf_url=pdf_url,
+                doi=doi,
+                source=server,
+                topic_hint=cat_raw or label_name,
+                authority_weight=8,
+            )
+        )
+        if len(papers) >= max_items:
+            break
 
     return papers

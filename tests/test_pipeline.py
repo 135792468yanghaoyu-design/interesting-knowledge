@@ -25,6 +25,7 @@ from src.notifier import (
     send_serverchan,
 )
 from src.renderer import render_email_html, render_markdown, render_rss_xml
+from src.sources.life_med import _fetch_rxiv_papers
 from src.sources.top_journals import _parse_rss_xml
 
 
@@ -153,6 +154,35 @@ class TestDailyPaperRadar(unittest.TestCase):
         self.assertEqual(len(parsed), 1)
         self.assertEqual(parsed[0].doi, "10.1038/s41586-026-00002-y")
         self.assertIn("insect cognition", parsed[0].abstract)
+
+    def test_biorxiv_medrxiv_parsing(self) -> None:
+        fake_resp = {
+            "collection": [
+                {
+                    "doi": "10.1101/2026.12.28.123456",
+                    "title": "Afternoon naps improve creative problem solving in healthy young adults",
+                    "authors": "Li, Mei; Wang, Jun",
+                    "date": "2026-12-28",
+                    "version": "1",
+                    "category": "neuroscience",
+                    "abstract": "A controlled trial shows a 20-minute afternoon nap significantly boosts insight on lateral thinking puzzles compared with quiet rest.",
+                },
+                {
+                    "doi": "10.1101/2026.12.28.999999",
+                    "title": "Unrelated plant genomics study outside configured life categories",
+                    "authors": "Someone",
+                    "date": "2026-12-28",
+                    "version": "1",
+                    "category": "plant biology",
+                    "abstract": "Long abstract about a plant genome that should be filtered out by category.",
+                },
+            ]
+        }
+        with patch("src.sources.life_med.http_get_json", return_value=fake_resp):
+            items = _fetch_rxiv_papers("biorxiv", ["neuroscience"], 7, 5, "生命与医学")
+        self.assertEqual(len(items), 1)
+        self.assertEqual(items[0].pdf_url, "https://www.biorxiv.org/content/10.1101/2026.12.28.123456v1.full.pdf")
+        self.assertIn("bioRxiv", items[0].venue)
 
     def test_dedup_merge_and_history_store(self) -> None:
         papers = _sample_papers()
