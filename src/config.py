@@ -79,6 +79,9 @@ def resolve_ai_providers(config: dict[str, Any]) -> list[AIProviderConfig]:
 
         api_key_env = str(section.get("api_key_env", "")).strip()
         api_key = os.environ.get(api_key_env, "").strip() if api_key_env else ""
+        if api_key.lower().startswith("bearer "):
+            api_key = api_key[7:].strip()
+        api_key = api_key.strip("\"'")
         if not api_key:
             continue
 

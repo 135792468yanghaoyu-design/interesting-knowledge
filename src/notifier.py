@@ -109,14 +109,56 @@ def send_serverchan(digest: DailyDigest, sendkey: str) -> None:
 
 
 # ------------------------------------------------------------------------------
-# 2. PushPlus（微信 HTML 富文本推送）
+# 2. PushPlus（微信精简 HTML 富文本推送，严格控制在 2 万字上限以内）
 # ------------------------------------------------------------------------------
+def build_pushplus_html(digest: DailyDigest) -> str:
+    """构造超精简 HTML（严格控制在数千字以内，绝不触发 PushPlus 长度上限）。"""
+    page_url = build_digest_page_url(digest.site_url, digest.date)
+    parts: list[str] = [
+        f"<h3>📚 {html.escape(digest.site_title)} · {html.escape(digest.date)}</h3>"
+        f"<p>{html.escape(digest.editorial_intro[:220])}</p>",
+    ]
+    if page_url:
+        parts.append(f"<p>🌐 <a href='{html.escape(page_url)}'><b>点此打开网页版完整日报（含全部详情与收藏）→</b></a></p>")
+    parts.append("<hr/>")
+
+    for idx, p in enumerate(digest.papers, start=1):
+        links: list[str] = []
+        if p.primary_read_url:
+            links.append(f"<a href='{html.escape(p.primary_read_url)}'>📖直达原文</a>")
+        if p.pdf_url and p.pdf_url != p.primary_read_url:
+            links.append(f"<a href='{html.escape(p.pdf_url)}'>📄免费PDF</a>")
+        if p.code_url:
+            links.append(f"<a href='{html.escape(p.code_url)}'>💻代码</a>")
+
+        summary_short = p.summary[:180] + ("..." if len(p.summary) > 180 else "")
+        why_short = p.why_interesting[:100] + ("..." if len(p.why_interesting) > 100 else "")
+        parts.append(
+            f"<p><b>{idx}. [{html.escape(p.track_label)}] {html.escape(p.zh_title[:80])}</b><br/>"
+            f"<small>{html.escape(p.venue[:60])} · 趣味{p.fun_score}/10 · 权威{p.authority_score}/10</small><br/>"
+            f"💡 {html.escape(p.one_liner[:120])}<br/>"
+            f"📝 {html.escape(summary_short)}<br/>"
+            f"✨ {html.escape(why_short)}<br/>"
+            f"🔗 {' | '.join(links)}</p>"
+        )
+
+    return "".join(parts)
+
+
 def send_pushplus(digest: DailyDigest, token: str, topic: str = "") -> None:
+    content = build_pushplus_html(digest)
+    template = "html"
+    # 双重保险：严格限制在 6000 字符以内，彻底杜绝 PushPlus 2 万字/字节上限报错
+    if len(content) > 6000:
+        content = _build_compact_markdown(digest, include_summary=False)[:5800]
+        template = "markdown"
+
+    logger.info("准备发送 PushPlus 推送（template=%s, 长度=%d 字符）", template, len(content))
     payload: dict[str, Any] = {
         "token": token,
         "title": f"📚 每日权威趣味文献 · {digest.date}（{len(digest.papers)}篇）",
-        "content": render_email_html(digest),
-        "template": "html",
+        "content": content,
+        "template": template,
     }
     if topic:
         payload["topic"] = topic

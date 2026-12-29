@@ -21,6 +21,7 @@ from src.notifier import (
     _chunk_text_by_bytes,
     build_dingtalk_signed_url,
     build_feishu_payload,
+    build_pushplus_html,
     send_serverchan,
 )
 from src.renderer import render_email_html, render_markdown, render_rss_xml
@@ -310,6 +311,10 @@ class TestDailyPaperRadar(unittest.TestCase):
             email_html = render_email_html(digest)
             self.assertIn("打开网页版完整日报", email_html)
             self.assertIn("免费全文/PDF", email_html)
+
+            pp_html = build_pushplus_html(digest)
+            self.assertLess(len(pp_html), 18000)
+            self.assertIn("直达原文", pp_html)
 
             # 验证 Server酱³ 与 Turbo 路由区分
             called: list[str] = []
