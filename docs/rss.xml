@@ -5,62 +5,62 @@
     <link>https://135792468yanghaoyu-design.github.io/interesting-knowledge/</link>
     <description>每天精选全球顶刊与前沿领域最有意思、最值得读的权威研究</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 05:54:36 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 05:55:23 +0000</lastBuildDate>
     <item>
-      <title>[综合顶刊] 智能手表立大功：AI发光加震动就能测高血压</title>
-      <link>https://www.nature.com/articles/d41586-026-03871-w</link>
-      <guid isPermaLink="false">2026-12-30:doi:10.1038/d41586-026-03871-w</guid>
-      <pubDate>Wed, 30 Dec 2026 05:54:36 +0000</pubDate>
-      <description><![CDATA[<p><strong>[综合顶刊 · Nature]</strong></p><p><strong>一句话亮点：</strong>科学家开发出全新AI系统，能仅靠普通智能手表的光学和加速度传感器，在日常生活中准确检测高血压。</p><p><strong>核心概括：</strong>这项发表在《自然》上的研究指出，研究人员开发了一种人工智能系统，能够利用消费级智能手表中的光电和加速度传感器，在日常佩戴过程中揪出高血压。经过测试，这个系统在检测高血压方面的准确度，竟然完全不输医生办公室里传统的袖带式血压测量！这意味着未来我们可能不用再天天绑个袖带量血压了。</p><p><strong>为什么有意思：</strong>以后买智能手表不仅能计步，还能随时监测血压状况，对高血压人群来说简直是日常健康管理的福音，再也不用和硬邦邦的袖带较劲了。</p><p>原文链接：<a href="https://www.nature.com/articles/d41586-026-03871-w">https://www.nature.com/articles/d41586-026-03871-w</a></p>]]></description>
+      <title>[生活与跨学科] 日本传统养生跨入现代科学：Yojo 2.0教你如何优雅抗衰</title>
+      <link>https://doi.org/10.3389/fragi.2026.2032391</link>
+      <guid isPermaLink="false">2026-12-31:doi:10.3389/fragi.2026.2032391</guid>
+      <pubDate>Thu, 31 Dec 2026 05:55:23 +0000</pubDate>
+      <description><![CDATA[<p><strong>[生活与跨学科 · Frontiers in Aging]</strong></p><p><strong>一句话亮点：</strong>把江户时代的传统养生智慧升级为现代科学框架，从饮食睡眠到环境调节，全方位解锁健康长寿的秘密。</p><p><strong>核心概括：</strong>源自日本江户时代的传统概念“Yojo”（养生），原本强调通过饮食、运动、睡眠和保持适度来保养生命。这项研究结合现代生物学、公共卫生和环境科学证据，推出了升级版的“Yojo 2.0”框架。新框架不再只是个体盲目修身，而是将营养科学、线粒体功能、炎症机制、昼夜节律、肠道菌群及免疫韧性等科学证据整合进日常生活。它提倡通过环境和行为的协调调节，将养生理念从个人延伸到职场与整个社会，为实现健康长寿和生命韧性提供了可落地的科学指导。</p><p><strong>为什么有意思：</strong>这就像是把老祖宗传下来的养生经，拿现代生物医学和细胞科学逐条“加V认证”。以后养生再也不是玄学，而是有科学依据的生活方式说明书！</p><p>原文链接：<a href="https://doi.org/10.3389/fragi.2026.2032391">https://doi.org/10.3389/fragi.2026.2032391</a></p><p>免费全文/PDF：<a href="https://www.frontiersin.org/journals/aging/articles/10.3389/fragi.2026.2032391/pdf">https://www.frontiersin.org/journals/aging/articles/10.3389/fragi.2026.2032391/pdf</a></p>]]></description>
     </item>
     <item>
-      <title>[AI 与计算机] 实时视听流互动：看顶尖AI如何打造会思考的世界模型</title>
-      <link>https://arxiv.org/abs/2612.45408</link>
-      <guid isPermaLink="false">2026-12-30:arxiv:2612.45408</guid>
-      <pubDate>Wed, 30 Dec 2026 05:54:36 +0000</pubDate>
-      <description><![CDATA[<p><strong>[AI 与计算机 · Hugging Face Daily Papers · OpenGWM]</strong></p><p><strong>一句话亮点：</strong>GWM-Elysium-v1重磅登场，将智能规划与实时视听生成完美结合，带来无缝的交互式世界模型体验。</p><p><strong>核心概括：</strong>面对实时互动世界模型中“智能规划”与“持续生成”难以兼顾的难题，研究团队推出了GWM-Elysium-v1。它通过协同设计‘全能规划器’与‘全能流式渲染器’，用统一的控制协议将高层意图与精细生成连结起来，同时在多次交互中保持世界状态的连贯。通过将双向基模型转化为少量步数的因果流式渲染器，它在多个基准测试中超越了专业编辑器和商业模型，大大降低了画面破损率。</p><p><strong>为什么有意思：</strong>这就好比给AI装上了一个既懂宏观剧本、又擅长实时特效的“超级导演大脑”，让未来沉浸式虚拟世界的实时交互变得更加丝滑真实。</p><p>原文链接：<a href="https://arxiv.org/abs/2612.45408">https://arxiv.org/abs/2612.45408</a></p><p>免费全文/PDF：<a href="https://arxiv.org/pdf/2612.45408.pdf">https://arxiv.org/pdf/2612.45408.pdf</a></p>]]></description>
+      <title>[生命与医学] 熬夜和作息不规律对血压的打击，男女原来大不一样</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43257024/</link>
+      <guid isPermaLink="false">2026-12-31:doi:10.1093/sleep/zsag336</guid>
+      <pubDate>Thu, 31 Dec 2026 05:55:23 +0000</pubDate>
+      <description><![CDATA[<p><strong>[生命与医学 · Sleep]</strong></p><p><strong>一句话亮点：</strong>生物钟紊乱与睡眠时间忽早忽晚，会通过不同的方式悄悄影响男女性的24小时血压波动。</p><p><strong>核心概括：</strong>睡眠和生物钟紊乱一直是健康的隐形杀手。这项研究招募了健康成年人，通过唾液褪黑素测定生物钟相位，并使用动态血压监测仪追踪长达48小时的血压数据。研究发现，生物钟错位和睡眠启动时间的波动，与夜间血压下降幅度以及收缩压真实变异性之间存在显著的性别交互作用。这意味着作息不规律或昼夜节律不对齐对血管系统的影响，在男性和女性身上可能表现出不同的特点，为理解心血管健康的性别差异提供了新线索。</p><p><strong>为什么有意思：</strong>总觉得熬夜对身体不好？这项研究用动态血压告诉你，作息紊乱在男女身体里掀起的“血压波澜”还真有点性别差异。今晚还要盲目修仙吗？</p><p>原文链接：<a href="https://pubmed.ncbi.nlm.nih.gov/43257024/">https://pubmed.ncbi.nlm.nih.gov/43257024/</a></p>]]></description>
     </item>
     <item>
-      <title>[生命与医学] 跳蛛的绝技：靠转动眼底视网膜实现精准“变焦”</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43254026/</link>
-      <guid isPermaLink="false">2026-12-30:doi:10.1016/j.cub.2026.12.011</guid>
-      <pubDate>Wed, 30 Dec 2026 05:54:36 +0000</pubDate>
-      <description><![CDATA[<p><strong>[生命与医学 · Current biology : CB]</strong></p><p><strong>一句话亮点：</strong>最新研究发现，跳蛛通过巧妙调整眼底视网膜的方向，能在向下看时实现动态对焦，提升视力与立体感。</p><p><strong>核心概括：</strong>为了探究跳蛛视系统的对焦与深度感知机制，科学家对斑管脚跳蛛进行了光学与X射线同步成像测量。研究发现，虽然跳蛛主眼的角膜透镜折射率随角度增加，且眼轴长度在视网膜摆动时保持不变，但当它们的眼睛向下看时，视网膜会渐进式地向更近的距离对焦。这种动态对焦完美匹配了地面上的生存环境，不仅能看清前方目标，还极大地增强了对脚下物体的深度判断与辨别能力。</p><p><strong>为什么有意思：</strong>原来蜘蛛也是个天然的“微距摄影大师”，靠转动眼底视网膜就能自带远近双焦镜头，这可比人类的变焦相机还要精妙天然得多。</p><p>原文链接：<a href="https://pubmed.ncbi.nlm.nih.gov/43254026/">https://pubmed.ncbi.nlm.nih.gov/43254026/</a></p>]]></description>
+      <title>[AI 与计算机] 告别AI画画“群魔乱舞”：PreciseGen让多模态模型实现精准控制</title>
+      <link>https://arxiv.org/abs/2612.47191</link>
+      <guid isPermaLink="false">2026-12-31:arxiv:2612.47191</guid>
+      <pubDate>Thu, 31 Dec 2026 05:55:23 +0000</pubDate>
+      <description><![CDATA[<p><strong>[AI 与计算机 · Hugging Face Daily Papers · Adobe Research]</strong></p><p><strong>一句话亮点：</strong>通过“计划与执行”的创新框架，AI不仅能看懂画面，还能像人类一样精准定位并生成复杂的图像。</p><p><strong>核心概括：</strong>现有的统一多模态模型在处理精细的图像生成和编辑时，常常捉襟见肘，比如在多对象组合或精准空间操纵上表现不佳。这是因为它们虽然有强大的理解能力，却很难把这些空间先验完美传递给生成模块。为此，研究团队提出了PreciseGen框架。它让理解模块先输出带边界框和描述的明确对象级计划，再通过区域感知路由注意力和边界对齐位置编码，把文本指令死死钉在对应的像素区域上。无需额外训练新参数，就大幅提升了AI生成图像的精准控制力。</p><p><strong>为什么有意思：</strong>用AI画图时总遇到“把苹果画在盘子外面”的尴尬？这个技术就像给AI大脑装了一把直尺和量角器，终于能做到指哪打哪了。</p><p>原文链接：<a href="https://arxiv.org/abs/2612.47191">https://arxiv.org/abs/2612.47191</a></p><p>免费全文/PDF：<a href="https://arxiv.org/pdf/2612.47191.pdf">https://arxiv.org/pdf/2612.47191.pdf</a></p>]]></description>
     </item>
     <item>
-      <title>[生活与跨学科] 为什么总忍不住买太多？其实是你对自己的厨艺盲目乐观</title>
-      <link>https://doi.org/10.1016/j.ecolecon.2026.109346</link>
-      <guid isPermaLink="false">2026-12-30:doi:10.1016/j.ecolecon.2026.109346</guid>
-      <pubDate>Wed, 30 Dec 2026 05:54:36 +0000</pubDate>
-      <description><![CDATA[<p><strong>[生活与跨学科 · Ecological Economics]</strong></p><p><strong>一句话亮点：</strong>家庭食物浪费的罪魁祸首不仅是买得多，更是因为人们在认知上对自己的食物管理能力过于乐观。</p><p><strong>核心概括：</strong>全球超过一半的食物浪费发生在供应链的最后端——也就是普通家庭里。这项发表在《生态经济学》上的研究建立了一个理论模型，指出家庭成员其实并不能完美掌握自己规划、准备和储存食物的能力。由于存在‘过度乐观’这种认知偏差，人们会战略性地忽略对自身能力不利的信号，从而导致错误的购买预测和食物消耗失调，最终产生大量食物浪费。这也为日后出台减少浪费的政策提供了理论依据。</p><p><strong>为什么有意思：</strong>每次看着冰箱里过期坏掉的蔬菜陷入沉思时，终于找到了科学背锅侠：不是我爱浪费，是我的盲目乐观在作祟！</p><p>原文链接：<a href="https://doi.org/10.1016/j.ecolecon.2026.109346">https://doi.org/10.1016/j.ecolecon.2026.109346</a></p><p>免费全文/PDF：<a href="https://doi.org/10.1016/j.ecolecon.2026.109346">https://doi.org/10.1016/j.ecolecon.2026.109346</a></p>]]></description>
+      <title>[AI 与计算机] 小白秒变设计大师：DesignX让AI帮你轻松搞定专业级视觉设计</title>
+      <link>https://arxiv.org/abs/2612.43775</link>
+      <guid isPermaLink="false">2026-12-31:arxiv:2612.43775</guid>
+      <pubDate>Thu, 31 Dec 2026 05:55:23 +0000</pubDate>
+      <description><![CDATA[<p><strong>[AI 与计算机 · Hugging Face Daily Papers · CUHK]</strong></p><p><strong>一句话亮点：</strong>不仅能根据你的喜好推荐和生成设计模板，还能把一张普通图片自动拆解为可编辑的图层和代码。</p><p><strong>核心概括：</strong>面对专业视觉设计门槛高、图片难以二次编辑的痛点，研究团队推出了基于推荐的视觉设计智能体DesignX。它拥有强大的模板库以及分类、检索和生成三大核心技能，并能通过偏好记忆越用越懂你的审美。不仅如此，它还引入了基于视觉语言模型、扩散Transformer和文本属性预测器的光栅图像分解框架，能把一张普通的扁平图像巧妙拆解成六种带有位置和描述的可编辑元素，甚至直接生成简单的矢量图代码，大大降低了专业设计的门槛。</p><p><strong>为什么有意思：</strong>以后做海报再也不用求设计师改稿了，让AI智能体根据你的喜好直接生成并拆解成可随意修改的图层，打工人直呼解放！</p><p>原文链接：<a href="https://arxiv.org/abs/2612.43775">https://arxiv.org/abs/2612.43775</a></p><p>免费全文/PDF：<a href="https://arxiv.org/pdf/2612.43775.pdf">https://arxiv.org/pdf/2612.43775.pdf</a></p>]]></description>
     </item>
     <item>
-      <title>[生活与跨学科] Z世代炒股是怎么被“错失恐惧”和情绪牵着鼻子走的？</title>
-      <link>https://shodhprakashan.in/index.php/journal/article/view/226</link>
-      <guid isPermaLink="false">2026-12-30:title:e47f85b86bbb47fb</guid>
-      <pubDate>Wed, 30 Dec 2026 05:54:36 +0000</pubDate>
-      <description><![CDATA[<p><strong>[生活与跨学科 · शोध प्रकाशन SHODH PRAKASHAN]</strong></p><p><strong>一句话亮点：</strong>年轻人炒股不光看财报，社交软件里的同伴压力、FOMO情绪和跟风心理，才是让他们频频情绪化决策的幕后推手。</p><p><strong>核心概括：</strong>随着手机炒股软件和同业交流的普及，年轻投资者面临的信息环境已经彻底改变。这项研究构建了一个综合行为框架，探讨了“错失恐惧”（FOMO）、从众心理、过度自信、损失厌恶如何与Z世代的投资行为挂钩，并把“情绪化决策”当成连接它们的心理桥梁。研究指出，数字化带来的便利虽然降低了搜索成本，但也加剧了社交对比和对市场行情的焦虑冲动，为理解当代年轻人的理财心理提供了有趣的切入点。</p><p><strong>为什么有意思：</strong>每次看到别人晒收益就心痒痒想梭哈？这篇研究简直就是当代年轻人炒股的“心理照妖镜”，提醒我们在数字时代的理财路上，管住情绪比看懂K线图还难。</p><p>原文链接：<a href="https://shodhprakashan.in/index.php/journal/article/view/226">https://shodhprakashan.in/index.php/journal/article/view/226</a></p><p>免费全文/PDF：<a href="https://shodhprakashan.in/index.php/journal/article/download/226/230">https://shodhprakashan.in/index.php/journal/article/download/226/230</a></p>]]></description>
+      <title>[综合顶刊] 吃进嘴里的每一口饭，其实都是牵一发而动全身的生态大局</title>
+      <link>https://doi.org/10.1038/s43016-026-01463-5</link>
+      <guid isPermaLink="false">2026-12-31:doi:10.1038/s43016-026-01463-5</guid>
+      <pubDate>Thu, 31 Dec 2026 05:55:23 +0000</pubDate>
+      <description><![CDATA[<p><strong>[综合顶刊 · Nature Food]</strong></p><p><strong>一句话亮点：</strong>最新研究系统梳理了125项前沿文献，试图彻底理清错综复杂的全球食品系统到底藏着多少门道。</p><p><strong>核心概括：</strong>我们每天端上饭桌的食物，从田间地头到物流运输，再到最终消化，其实是一个极其庞杂的复合系统。在这项新研究中，科学家系统梳理了125项同行评议研究，全面审视了多领域分析食品系统的方法。结果不仅展示了过去科学家们是如何观察系统内部各种网状互动的，还指出了当前方法论上还有哪些没填满的空白，为未来如何更聪明、更可持续地吃好每一顿饭打下了坚实基础。</p><p><strong>为什么有意思：</strong>每次吃外卖或逛超市时，你可能只关心好吃不好吃。但这篇研究提醒我们，盘子里的每一口饭背后，都连着全球生态、经济和农业的大网，懂点大局观，吃起来更香！</p><p>原文链接：<a href="https://doi.org/10.1038/s43016-026-01463-5">https://doi.org/10.1038/s43016-026-01463-5</a></p>]]></description>
     </item>
     <item>
-      <title>[生活与跨学科] 睡不好不仅记性变差，连肚子里的微生物也跟着“受委屈”？</title>
-      <link>https://doi.org/10.3390/nu18244247</link>
-      <guid isPermaLink="false">2026-12-30:doi:10.3390/nu18244247</guid>
-      <pubDate>Wed, 30 Dec 2026 05:54:36 +0000</pubDate>
-      <description><![CDATA[<p><strong>[生活与跨学科 · Nutrients]</strong></p><p><strong>一句话亮点：</strong>睡眠、免疫力和肠道菌群之间存在微妙联系，它们共同在记忆巩固的幕后扮演着复杂而迷人的角色。</p><p><strong>核心概括：</strong>这篇综述性文章深入探讨了睡眠、免疫系统与肠道菌群如何联手影响记忆巩固。人类研究发现，睡眠障碍往往伴随着肠道微生物特征的改变和认知受损；而动物实验也显示，剥夺睡眠会扰乱肠道菌群和免疫反应。科学家们正试图通过肠道屏障、微生物代谢物等机制，把睡眠不好和记性变差串联起来。不过，目前这些多属于相关性观察或特定模型推演，真正的因果链条还在进一步探索中。</p><p><strong>为什么有意思：</strong>经常熬夜不仅让你变秃变笨，还可能让肠道里的“小精灵”集体闹情绪。下次熬夜前，想想你的肠道菌群可能正在抗议！</p><p>原文链接：<a href="https://doi.org/10.3390/nu18244247">https://doi.org/10.3390/nu18244247</a></p><p>免费全文/PDF：<a href="https://www.mdpi.com/2072-6643/18/24/4247/pdf">https://www.mdpi.com/2072-6643/18/24/4247/pdf</a></p>]]></description>
+      <title>[综合顶刊] 肠道菌群大揭秘：你的肚子原来是窥探身体健康的风向标</title>
+      <link>https://www.cell.com/cell/fulltext/S0092-8674(26)01457-1?rss=yes</link>
+      <guid isPermaLink="false">2026-12-31:doi:10.1016/j.cell.2026.11.040</guid>
+      <pubDate>Thu, 31 Dec 2026 05:55:23 +0000</pubDate>
+      <description><![CDATA[<p><strong>[综合顶刊 · Cell]</strong></p><p><strong>一句话亮点：</strong>通过建立庞大的真实世界泛癌症微生物队列，科学家发现肠道菌群能为癌症诊断和治疗提供重要线索。</p><p><strong>核心概括：</strong>在这项发表于《细胞》杂志的研究中，科研团队建立了一个横跨多种癌症的大型真实世界微生物队列。研究成功区分了不同癌症中“共享的”与“癌症特异性的”微生物改变，并将这些发现的临床意义扩展到了免疫检查点抑制剂之外。这些发现为未来的前瞻性研究铺平了道路，未来医生或许能通过评估肠道菌群特征来诊断癌症相关的菌群失调、优化病情预后、预测治疗副作用，甚至指导具体的治疗决策。</p><p><strong>为什么有意思：</strong>以前总觉得肠道菌群只管消化和便秘，现在连抗癌都要靠它把关。看来以后不仅要管住嘴，还得好好伺候肚子里这群形形色色的小细菌！</p><p>原文链接：<a href="https://www.cell.com/cell/fulltext/S0092-8674(26)01457-1?rss=yes">https://www.cell.com/cell/fulltext/S0092-8674(26)01457-1?rss=yes</a></p>]]></description>
     </item>
     <item>
-      <title>[综合顶刊] 跨越整个地球动手术：美国医生如何远程操刀非洲前列腺切除？</title>
-      <link>https://www.nature.com/articles/d41586-026-03946-8</link>
-      <guid isPermaLink="false">2026-12-30:doi:10.1038/d41586-026-03946-8</guid>
-      <pubDate>Wed, 30 Dec 2026 05:54:36 +0000</pubDate>
-      <description><![CDATA[<p><strong>[综合顶刊 · Nature]</strong></p><p><strong>一句话亮点：</strong>在一项受监管的临床试验中，美国医生通过机器人成功在安哥拉完成了10台前列腺手术，全程零并发症。</p><p><strong>核心概括：</strong>这篇发表在《自然》上的报道展示了一项令人瞩目的医疗突破：在严格监督的临床试验下，医生使用机器人技术跨越大洋，远程为身处非洲安哥拉的患者成功完成了十台前列腺手术，并且在术中和术后均未报告任何并发症。这一里程碑式的成果充分证明了跨洲远程外科手术的可行性，未来有望让偏远和医疗资源匮乏地区的患者也能享受到顶尖专家的手术治疗。</p><p><strong>为什么有意思：</strong>这简直是医疗界的“星际远航”！以后看名医可能连护照都不用办了，专家坐在大洋彼岸就能动刀，科技改变生命边界诚不我欺。</p><p>原文链接：<a href="https://www.nature.com/articles/d41586-026-03946-8">https://www.nature.com/articles/d41586-026-03946-8</a></p>]]></description>
+      <title>[生活与跨学科] 城市里的绿植到底让人多快乐？社交媒体的大数据泄露了秘密</title>
+      <link>https://doi.org/10.3389/frsc.2026.1915488</link>
+      <guid isPermaLink="false">2026-12-31:doi:10.3389/frsc.2026.1915488</guid>
+      <pubDate>Thu, 31 Dec 2026 05:55:23 +0000</pubDate>
+      <description><![CDATA[<p><strong>[生活与跨学科 · Frontiers in Sustainable Cities]</strong></p><p><strong>一句话亮点：</strong>通过分析上万条真实社交媒体发帖，科学家发现人类对城市自然的喜爱压倒性地偏向积极情绪。</p><p><strong>核心概括：</strong>城市里的绿洲和公园对我们的幸福感至关重要，但城市规划者很难实时掌握公众的真实感受。研究人员收集了来自各大社交平台的全球英语公开内容，并建立了一个由人工严格打标签的黄金标准数据集。利用这个标准训练了四种情感分析模型后，研究发现它们的准确率表现相当（约72%至77%）。在对上万条帖子进行过滤和分析后，结果显示人们对城市自然的态度绝大多数是积极的，其中脸书和照片墙用户的赞美情绪尤为浓厚。</p><p><strong>为什么有意思：</strong>每次在朋友圈晒公园里的花花草草时，你其实正在为城市规划提供宝贵的数据。原来大家对绿化发自内心的夸奖，大数据全都看得见！</p><p>原文链接：<a href="https://doi.org/10.3389/frsc.2026.1915488">https://doi.org/10.3389/frsc.2026.1915488</a></p><p>免费全文/PDF：<a href="https://www.frontiersin.org/journals/sustainable-cities/articles/10.3389/frsc.2026.1915488/pdf">https://www.frontiersin.org/journals/sustainable-cities/articles/10.3389/frsc.2026.1915488/pdf</a></p>]]></description>
     </item>
     <item>
-      <title>[AI 与计算机] 当AI学会自己动手术：大模型直接修改模型权重来纠错！</title>
-      <link>https://arxiv.org/abs/2612.44245</link>
-      <guid isPermaLink="false">2026-12-30:arxiv:2612.44245</guid>
-      <pubDate>Wed, 30 Dec 2026 05:54:36 +0000</pubDate>
-      <description><![CDATA[<p><strong>[AI 与计算机 · Hugging Face Daily Papers (arXiv)]</strong></p><p><strong>一句话亮点：</strong>最新的AI智能体无需通过传统的梯度下降，就能直接修改自身的模型权重，像外科医生一样精准修复逻辑漏洞。</p><p><strong>核心概括：</strong>AI还能自己给自己“整容”？最新研究测试了无梯度的编码智能体直接编辑模型权重的能力。结果发现，通过直接修改权重，AI不仅能修复重复输出的Bug，还能在损坏的强化学习运行中恢复大部分丢失的分数，甚至在一款800M的模型中把千余个权重调整到几乎消灭了回答后的死机重启。这种直接编辑权重的新技能在早期大模型中几乎无法实现，为人类引导模型训练提供了一条与数据工程和算法设计并列的“第三条道路”。</p><p><strong>为什么有意思：</strong>AI开始自己“动大手术”改代码和权重了！这就像是机器人学会了自己拿电烙铁修理自己的脑回路，科幻小说里的情节正在现实中上演。</p><p>原文链接：<a href="https://arxiv.org/abs/2612.44245">https://arxiv.org/abs/2612.44245</a></p><p>免费全文/PDF：<a href="https://arxiv.org/pdf/2612.44245.pdf">https://arxiv.org/pdf/2612.44245.pdf</a></p>]]></description>
+      <title>[综合顶刊] 中国南方出土的古人类牙齿，可能揭示了一个全新的神秘远古家族</title>
+      <link>https://www.nature.com/articles/d41586-026-03609-8</link>
+      <guid isPermaLink="false">2026-12-31:doi:10.1038/d41586-026-03609-8</guid>
+      <pubDate>Thu, 31 Dec 2026 05:55:23 +0000</pubDate>
+      <description><![CDATA[<p><strong>[综合顶刊 · Nature]</strong></p><p><strong>一句话亮点：</strong>南中国发现的古人类牙齿化石暗示，更新世的东亚大地曾活跃着一个此前未知的古人类谱系。</p><p><strong>核心概括：</strong>人类演化史总是充满惊喜。继此前发现距今数万年的丹尼索瓦人牙齿化石之后，中国南方 subtropical 地区又出土了两颗距今超过10万年的古人类牙齿。科学家通过研究发现，它们可能属于一个此前尚未明确分类的古老原始人类谱系。这一发现犹如在复杂的演化拼图上又加了一块新拼图，明确指出在早晚更新世时期，东亚地区曾同时生活着多种不同的古人类种群。</p><p><strong>为什么有意思：</strong>想象一下，十多万年前的中国南方，可能不仅有我们熟悉的人类祖先，还活跃着别的神秘“表亲”。这简直就是现实版的远古“神仙打架”！</p><p>原文链接：<a href="https://www.nature.com/articles/d41586-026-03609-8">https://www.nature.com/articles/d41586-026-03609-8</a></p>]]></description>
     </item>
   </channel>
 </rss>
